@@ -1,0 +1,238 @@
+msgid ""
+msgstr ""
+"Language-Team: Rafał Wabik (IceG)\n"
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Preferred LTE bands"
+msgstr "Bandas LTE preferidas"
+
+msgid "Preferred 5G SA bands"
+msgstr "Bandas 5G SA preferidas"
+
+msgid "Preferred 5G NSA bands"
+msgstr "Bandas 5G NSA preferidas"
+
+msgid "Currently set LTE bands"
+msgstr "Bandas LTE configuradas"
+
+msgid "Currently set 5G SA bands"
+msgstr "Bandas 5G SA configuradas"
+
+msgid "Currently set 5G NSA bands"
+msgstr "Bandas 5G NSA configuradas"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "Bandas LTE/5G preferidas"
+
+msgid "Supported LTE bands"
+msgstr "Bandas LTE soportadas"
+
+msgid "Supported 5G SA bands"
+msgstr "Bandas 5G SA soportadas"
+
+msgid "Supported 5G NSA bands"
+msgstr "Bandas 5G NSA soportadas"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "No se pueden leer las bandas 5G. Compruebe si su módem soporta esta tecnología y si está en la lista de módems compatibles."
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "No se pueden leer las bandas LTE. Compruebe si su módem soporta esta tecnología y si está en la lista de módems compatibles."
+
+msgid "Configuration modem frequency bands. More information about the modemband application on the %seko.one.pl forum%s."
+msgstr "Configuración de bandas de frecuencia del módem. Más información sobre la aplicación modemband en el %sforo eko.one.pl%s."
+
+msgid "More information about the modemband application on the"
+msgstr "Más información sobre la aplicación modemband en el"
+
+msgid "eko.one.pl forum"
+msgstr "foro eko.one.pl"
+
+msgid "Unsupported Modem"
+msgstr "Módem no compatible"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "No se encontró ningún módem compatible. Compruebe si su módem soporta esta tecnología y si está en la lista de módems compatibles."
+
+msgid "Configuration Error"
+msgstr "Error de configuración"
+
+msgid "LTE Bands Configuration"
+msgstr "Configuración de bandas LTE"
+
+msgid "5G SA Bands Configuration"
+msgstr "Configuración de bandas 5G SA"
+
+msgid "5G NSA Bands Configuration"
+msgstr "Configuración de bandas 5G NSA"
+
+msgid "Preferred bands settings"
+msgstr "Ajustes de bandas preferidas"
+
+msgid "Modification of the bands"
+msgstr "Modificación de bandas"
+
+msgid "Modem information"
+msgstr "Información del módem"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "Los nuevos ajustes de bandas se han enviado al módem. Si los cambios no son visibles, puede ser necesario reiniciar la conexión, el módem o el router."
+
+msgid "Apply changes"
+msgstr "Aplicar cambios"
+
+msgid "Restore"
+msgstr "Restaurar"
+
+msgid "Please select a band(s)"
+msgstr "Por favor, seleccione banda(s)"
+
+msgid "Bands configuration"
+msgstr "Configuración de bandas"
+
+msgid "Restore default bands"
+msgstr "Restaurar bandas predeterminadas"
+
+msgid "Waiting for device..."
+msgstr "Esperando al dispositivo..."
+
+msgid "Rebooting…"
+msgstr "Reiniciando…"
+
+msgid "Perform reboot"
+msgstr "Ejecutar reinicio"
+
+msgid "Restart"
+msgstr "Reiniciar conexión"
+
+msgid "Reboot"
+msgstr "Reiniciar dispositivo"
+
+msgid "Refresh"
+msgstr "Refrescar"
+
+msgid "Do you really want to restart the device?"
+msgstr "¿Realmente desea reiniciar el dispositivo?"
+
+msgid "Additional options"
+msgstr "Opciones adicionales"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "Seleccione la(s) banda(s) preferida(s) para el módem."
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "¿Realmente desea configurar todas las bandas posibles para el módem?"
+
+msgid "Preferred bands"
+msgstr "Bandas preferidas"
+
+msgid "Configuration"
+msgstr "Configuración"
+
+msgid "Configuration modemband"
+msgstr "Configuración modemband"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "Panel de configuración para modemband y la interfaz gráfica."
+
+msgid "Interface"
+msgstr "Interfaz"
+
+msgid "Network interface for Internet access."
+msgstr "Interfaz de red para acceso a Internet."
+
+msgid "WAN restart after making changes to bands."
+msgstr "Reiniciar WAN después de cambiar las bandas."
+
+msgid "Modem restart"
+msgstr "Reinicio del módem"
+
+msgid "Modem restart after making changes to bands."
+msgstr "Reiniciar módem después de cambiar las bandas."
+
+msgid "Restart with AT command"
+msgstr "Reiniciar con comando AT"
+
+msgid "AT command to restart the modem."
+msgstr "Comando AT para reiniciar el módem."
+
+msgid "Port for communication with the modem"
+msgstr "Puerto de comunicación con el módem"
+
+msgid "Please select a port"
+msgstr "Por favor seleccione un puerto"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "Seleccione uno de los puertos ttyUSBX disponibles."
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "Pista: Opción dedicada al router ZTE MF286D."
+
+msgid "Disable"
+msgstr "Desactivar"
+
+msgid "Enable"
+msgstr "Activar"
+
+msgid "Modem settings template"
+msgstr "Plantilla de ajustes del módem"
+
+msgid "Modem template configuration"
+msgstr "Configuración de plantilla del módem"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "Panel de ajustes que permite personalizar el paquete para su módem."
+
+msgid "Edit script"
+msgstr "Editar script"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "Las bandas soportadas dependen de la región. Modificando la variable DEFAULT_LTE_BANDS puede adaptar el paquete a su módem."
+
+msgid "Waiting to read data from the modem..."
+msgstr "Esperando lectura de datos del módem..."
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Template loaded"
+msgstr "Plantilla cargada"
+
+msgid "Refresh the view"
+msgstr "Refrescar vista"
+
+msgid "Reload"
+msgstr "Recargar"
+
+msgid "Select the modem settings file"
+msgstr "Seleccione el archivo de ajustes del módem"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "Seleccione la plantilla asignada al Vendor y ProdID del módem."
+
+msgid "Band selection switch"
+msgstr "Interruptor de selección de bandas"
+
+msgid "Deselect all"
+msgstr "Deseleccionar todo"
+
+msgid "Select all"
+msgstr "Seleccionar todo"
+
+msgid "Bands are disabled..."
+msgstr "Las bandas están desactivadas..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "Compruebe si ha seleccionado las bandas correctamente."
+
+msgid "No bands data available."
+msgstr "No hay datos de bandas disponibles."
+
+msgid "Information about package author and available support options."
+msgstr "Información sobre el autor del paquete y opciones de soporte."
+
+msgid "Restart WAN"
+msgstr "Reiniciar WAN"

@@ -1,0 +1,238 @@
+msgid ""
+msgstr ""
+"Language-Team: Rafał Wabik (IceG)\n"
+"Language: zh_Hant\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Preferred LTE bands"
+msgstr "首選 LTE 頻段"
+
+msgid "Preferred 5G SA bands"
+msgstr "首選 5G SA 頻段"
+
+msgid "Preferred 5G NSA bands"
+msgstr "首選 5G NSA 頻段"
+
+msgid "Currently set LTE bands"
+msgstr "目前設置的 LTE 頻段"
+
+msgid "Currently set 5G SA bands"
+msgstr "目前設置的 5G SA 頻段"
+
+msgid "Currently set 5G NSA bands"
+msgstr "目前設置的 5G NSA 頻段"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "首選 LTE/5G 頻段"
+
+msgid "Supported LTE bands"
+msgstr "支援的 LTE 頻段"
+
+msgid "Supported 5G SA bands"
+msgstr "支援的 5G SA 頻段"
+
+msgid "Supported 5G NSA bands"
+msgstr "支援的 5G NSA 頻段"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "無法讀取 5G 頻段。請檢查您的數據機是否支援該技術，以及是否在支援清單中。"
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "無法讀取 LTE 頻段。請檢查您的數據機是否支援該技術，以及是否在支援清單中。"
+
+msgid "Configuration modem frequency bands. More information about the modemband application on the %seko.one.pl forum%s."
+msgstr "數據機頻段配置。更多關於 modemband 應用的資訊請訪問 %seko.one.pl 論壇%s。"
+
+msgid "More information about the modemband application on the"
+msgstr "更多關於 modemband 應用的資訊請見"
+
+msgid "eko.one.pl forum"
+msgstr "eko.one.pl 論壇"
+
+msgid "Unsupported Modem"
+msgstr "不支援的數據機"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "未找到受支援的數據機。請檢查設備相容性。"
+
+msgid "Configuration Error"
+msgstr "配置錯誤"
+
+msgid "LTE Bands Configuration"
+msgstr "LTE 頻段配置"
+
+msgid "5G SA Bands Configuration"
+msgstr "5G SA 頻段配置"
+
+msgid "5G NSA Bands Configuration"
+msgstr "5G NSA 頻段配置"
+
+msgid "Preferred bands settings"
+msgstr "首選頻段設置"
+
+msgid "Modification of the bands"
+msgstr "修改頻段"
+
+msgid "Modem information"
+msgstr "數據機資訊"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "新頻段設置已發送至數據機。如果更改未生效，可能需要重啟連線、數據機或路由器。"
+
+msgid "Apply changes"
+msgstr "套用更改"
+
+msgid "Restore"
+msgstr "還原"
+
+msgid "Please select a band(s)"
+msgstr "請選擇頻段"
+
+msgid "Bands configuration"
+msgstr "頻段配置"
+
+msgid "Restore default bands"
+msgstr "還原預設頻段"
+
+msgid "Waiting for device..."
+msgstr "正在等待設備..."
+
+msgid "Rebooting…"
+msgstr "正在重啟…"
+
+msgid "Perform reboot"
+msgstr "執行重啟"
+
+msgid "Restart"
+msgstr "重啟連線"
+
+msgid "Reboot"
+msgstr "重啟設備"
+
+msgid "Refresh"
+msgstr "重新整理"
+
+msgid "Do you really want to restart the device?"
+msgstr "確定要重啟設備嗎？"
+
+msgid "Additional options"
+msgstr "附加選項"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "選擇數據機的首選頻段。"
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "確定要為數據機設置所有可能的頻段嗎？"
+
+msgid "Preferred bands"
+msgstr "首選頻段"
+
+msgid "Configuration"
+msgstr "配置"
+
+msgid "Configuration modemband"
+msgstr "modemband 配置"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "modemband 及其圖形介面程式的配置面板。"
+
+msgid "Interface"
+msgstr "介面"
+
+msgid "Network interface for Internet access."
+msgstr "用於訪問網際網路的網路介面。"
+
+msgid "WAN restart after making changes to bands."
+msgstr "更改頻段後重啟 WAN。"
+
+msgid "Modem restart"
+msgstr "重啟數據機"
+
+msgid "Modem restart after making changes to bands."
+msgstr "更改頻段後重啟數據機。"
+
+msgid "Restart with AT command"
+msgstr "使用 AT 命令重啟"
+
+msgid "AT command to restart the modem."
+msgstr "用於重啟數據機的 AT 命令。"
+
+msgid "Port for communication with the modem"
+msgstr "與數據機通訊的埠"
+
+msgid "Please select a port"
+msgstr "請選擇連接埠"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "選擇一個可用的 ttyUSBX 埠。"
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "提示：該選項專用於 ZTE MF286D 路由器。"
+
+msgid "Disable"
+msgstr "停用"
+
+msgid "Enable"
+msgstr "啟用"
+
+msgid "Modem settings template"
+msgstr "數據機設置範本"
+
+msgid "Modem template configuration"
+msgstr "數據機範本配置"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "modemband 應用設置面板，允許您為數據機自定義配置。"
+
+msgid "Edit script"
+msgstr "編輯指令碼"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "支援的頻段取決於所在地區。通過修改 DEFAULT_LTE_BANDS 變數，您可以輕鬆適配您的數據機。"
+
+msgid "Waiting to read data from the modem..."
+msgstr "正在等待讀取數據機資料..."
+
+msgid "Edit"
+msgstr "編輯"
+
+msgid "Template loaded"
+msgstr "範本已載入"
+
+msgid "Refresh the view"
+msgstr "重新整理視圖"
+
+msgid "Reload"
+msgstr "重新載入"
+
+msgid "Select the modem settings file"
+msgstr "選擇數據機設置檔案"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "選擇分配給該數據機廠商和產品 ID 的範本。"
+
+msgid "Band selection switch"
+msgstr "頻段選擇開關"
+
+msgid "Deselect all"
+msgstr "全不選"
+
+msgid "Select all"
+msgstr "全選"
+
+msgid "Bands are disabled..."
+msgstr "頻段已停用..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "檢查頻段選擇是否正確。"
+
+msgid "No bands data available."
+msgstr "無頻段資料。"
+
+msgid "Information about package author and available support options."
+msgstr "關於套件作者和支援選項的資訊。"
+
+msgid "Restart WAN"
+msgstr "重啟 WAN"

@@ -1,0 +1,245 @@
+msgid ""
+msgstr ""
+"Language-Team: Rafał Wabik (IceG)\n"
+"Language: cs\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+
+msgid "Preferred LTE bands"
+msgstr "Preferovaná pásma LTE"
+
+msgid "Preferred 5G SA bands"
+msgstr "Preferovaná pásma 5G SA"
+
+msgid "Preferred 5G NSA bands"
+msgstr "Preferovaná pásma 5G NSA"
+
+msgid "Currently set LTE bands"
+msgstr "Aktuálně nastavená pásma LTE"
+
+msgid "Currently set 5G SA bands"
+msgstr "Aktuálně nastavená pásma 5G SA"
+
+msgid "Currently set 5G NSA bands"
+msgstr "Aktuálně nastavená pásma 5G NSA"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "Preferovaná pásma LTE/5G"
+
+msgid "Supported LTE bands"
+msgstr "Podporovaná pásma LTE"
+
+msgid "Supported 5G SA bands"
+msgstr "Podporovaná pásma 5G SA"
+
+msgid "Supported 5G NSA bands"
+msgstr "Podporovaná pásma 5G NSA"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Nelze načíst pásma 5G. Zkontrolujte, zda váš modem podporuje tuto technologii a zda je na seznamu podporovaných modemů."
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Nelze načíst pásma LTE. Zkontrolujte, zda váš modem podporuje tuto technologii a zda je na seznamu podporovaných modemů."
+
+msgid ""
+"Configuration modem frequency bands. More "
+"information about the modemband application on the %seko.one.pl forum%s."
+msgstr ""
+"Konfigurace frekvenčních pásem modemu. Více "
+"informací o aplikaci modemband naleznete na %sforu eko.one.pl%s."
+
+msgid "More information about the modemband application on the"
+msgstr "Více informací o aplikaci modemband na"
+
+msgid "eko.one.pl forum"
+msgstr "fórum eko.one.pl"
+
+msgid "Unsupported Modem"
+msgstr "Nepodporovaný modem"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Nebyl nalezen žádný podporovaný modem. Zkontrolujte, zda váš modem podporuje tuto technologii a zda je na seznamu podporovaných modemů."
+
+msgid "Configuration Error"
+msgstr "Chyba konfigurace"
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Pásma LTE nelze načíst. Zkontrolujte, zda váš modem podporuje tuto technologii a zda je na seznamu podporovaných modemů."
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Pásma 5G nelze načíst. Zkontrolujte, zda váš modem podporuje tuto technologii a zda je na seznamu podporovaných modemů."
+
+msgid "LTE Bands Configuration"
+msgstr "Konfigurace pásem LTE"
+
+msgid "5G SA Bands Configuration"
+msgstr "Konfigurace pásem 5G SA"
+
+msgid "5G NSA Bands Configuration"
+msgstr "Konfigurace pásem 5G NSA"
+
+msgid "Preferred bands settings"
+msgstr "Nastavení preferovaných pásem"
+
+msgid "Modification of the bands"
+msgstr "Úprava pásem"
+
+msgid "Modem information"
+msgstr "Informace o modemu"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "Nové nastavení pásem bylo odesláno do modemu. Pokud změny nejsou viditelné, může být vyžadován restart připojení, modemu nebo routeru."
+
+msgid "Apply changes"
+msgstr "Použít změny"
+
+msgid "Restore"
+msgstr "Obnovit"
+
+msgid "Please select a band(s)"
+msgstr "Vyberte prosím pásmo(a)"
+
+msgid "Bands configuration"
+msgstr "Konfigurace pásem"
+
+msgid "Restore default bands"
+msgstr "Obnovit výchozí pásma"
+
+msgid "Waiting for device..."
+msgstr "Čekání na zařízení..."
+
+msgid "Rebooting…"
+msgstr "Restartování…"
+
+msgid "Perform reboot"
+msgstr "Provést restart"
+
+msgid "Restart"
+msgstr "Restart připojení"
+
+msgid "Reboot"
+msgstr "Restart zařízení"
+
+msgid "Refresh"
+msgstr "Obnovit"
+
+msgid "Do you really want to restart the device?"
+msgstr "Opravdu chcete zařízení restartovat?"
+
+msgid "Additional options"
+msgstr "Další možnosti"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "Vyberte preferované pásmo(a) pro modem."
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "Opravdu chcete pro modem nastavit všechna možná pásma?"
+
+msgid "Preferred bands"
+msgstr "Preferovaná pásma"
+
+msgid "Configuration"
+msgstr "Konfigurace"
+
+msgid "Configuration modemband"
+msgstr "Konfigurace modemband"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "Konfigurační panel pro aplikaci modemband a grafické rozhraní."
+
+msgid "Interface"
+msgstr "Rozhraní"
+
+msgid "Network interface for Internet access."
+msgstr "Síťové rozhraní pro přístup k internetu."
+
+msgid "WAN restart after making changes to bands."
+msgstr "Restart WAN po provedení změn v pásmech."
+
+msgid "Modem restart"
+msgstr "Restart modemu"
+
+msgid "Modem restart after making changes to bands."
+msgstr "Restart modemu po provedení změn v pásmech."
+
+msgid "Restart with AT command"
+msgstr "Restart pomocí AT příkazu"
+
+msgid "AT command to restart the modem."
+msgstr "AT příkaz pro restartování modemu."
+
+msgid "Port for communication with the modem"
+msgstr "Port pro komunikaci s modemem"
+
+msgid "Please select a port"
+msgstr "Vyberte prosím port"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "Vyberte jeden z dostupných portů ttyUSBX."
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "Nápověda: Možnost vyhrazená pro router ZTE MF286D."
+
+msgid "Disable"
+msgstr "Zakázat"
+
+msgid "Enable"
+msgstr "Povolit"
+
+msgid "Modem settings template"
+msgstr "Šablona nastavení modemu"
+
+msgid "Modem template configuration"
+msgstr "Konfigurace šablony modemu"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "Panel nastavení pro aplikaci modemband, který umožňuje přizpůsobit balíček pro váš modem."
+
+msgid "Edit script"
+msgstr "Upravit skript"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "Podporovaná pásma závisí na regionu, ve kterém modem pracuje. Úpravou proměnné DEFAULT_LTE_BANDS můžete balíček snadno přizpůsobit svému modemu."
+
+msgid "Waiting to read data from the modem..."
+msgstr "Čekání na čtení dat z modemu..."
+
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Template loaded"
+msgstr "Šablona načtena"
+
+msgid "Refresh the view"
+msgstr "Obnovit zobrazení"
+
+msgid "Reload"
+msgstr "Znovu načíst"
+
+msgid "Select the modem settings file"
+msgstr "Vyberte soubor nastavení modemu"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "Vyberte šablonu přiřazenou k Vendor ID a ProdID modemu."
+
+msgid "Band selection switch"
+msgstr "Přepínač volby pásem"
+
+msgid "Deselect all"
+msgstr "Odznačit vše"
+
+msgid "Select all"
+msgstr "Vybrat vše"
+
+msgid "Bands are disabled..."
+msgstr "Pásma jsou zakázána..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "Zkontrolujte, zda jste pásma vybrali správně."
+
+msgid "No bands data available."
+msgstr "Nejsou dostupná žádná data o pásmech."
+
+msgid "Information about package author and available support options."
+msgstr "Informace o autorovi balíčku a dostupných možnostech podpory."

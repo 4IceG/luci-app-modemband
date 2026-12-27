@@ -1,0 +1,245 @@
+msgid ""
+msgstr ""
+"Language-Team: Rafał Wabik (IceG)\n"
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Preferred LTE bands"
+msgstr "Voorkeurs-LTE-banden"
+
+msgid "Preferred 5G SA bands"
+msgstr "Voorkeurs-5G SA-banden"
+
+msgid "Preferred 5G NSA bands"
+msgstr "Voorkeurs-5G NSA-banden"
+
+msgid "Currently set LTE bands"
+msgstr "Momenteel ingestelde LTE-banden"
+
+msgid "Currently set 5G SA bands"
+msgstr "Momenteel ingestelde 5G SA-banden"
+
+msgid "Currently set 5G NSA bands"
+msgstr "Momenteel ingestelde 5G NSA-banden"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "Voorkeurs-LTE/5G-banden"
+
+msgid "Supported LTE bands"
+msgstr "Ondersteunde LTE-banden"
+
+msgid "Supported 5G SA bands"
+msgstr "Ondersteunde 5G SA-banden"
+
+msgid "Supported 5G NSA bands"
+msgstr "Ondersteunde 5G NSA-banden"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "5G-banden kunnen níet worden uitgelezen. Controleer of uw modem deze technologie ondersteunt en of deze in de lijst met ondersteunde modems staat."
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "LTE-banden kunnen níet worden uitgelezen. Controleer of uw modem deze technologie ondersteunt en of deze in de lijst met ondersteunde modems staat."
+
+msgid ""
+"Configuration modem frequency bands. More "
+"information about the modemband application on the %seko.one.pl forum%s."
+msgstr ""
+"Configuratie van de modemfrequentiebanden. Meer "
+"informatie over de modemband-applicatie op het %seko.one.pl-forum%s."
+
+msgid "More information about the modemband application on the"
+msgstr "Meer informatie over de modemband-applicatie op het"
+
+msgid "eko.one.pl forum"
+msgstr "eko.one.pl-forum"
+
+msgid "Unsupported Modem"
+msgstr "Niet-ondersteunde modem"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Geen ondersteunde modem gevonden. Controleer of uw modem deze technologie ondersteunt en of deze in de lijst met ondersteunde modems staat."
+
+msgid "Configuration Error"
+msgstr "Configuratieboodschap / Configuratiefout"
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "LTE-banden kunnen níet worden uitgelezen. Controleer of uw modem deze technologie ondersteunt en of deze in de lijst met ondersteunde modems staat."
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "5G-banden kunnen níet worden uitgelezen. Controleer of uw modem deze technologie ondersteunt en of deze in de lijst met ondersteunde modems staat."
+
+msgid "LTE Bands Configuration"
+msgstr "Configuratie LTE-banden"
+
+msgid "5G SA Bands Configuration"
+msgstr "Configuratie 5G SA-banden"
+
+msgid "5G NSA Bands Configuration"
+msgstr "Configuratie 5G NSA-banden"
+
+msgid "Preferred bands settings"
+msgstr "Instellingen voorkeursbanden"
+
+msgid "Modification of the bands"
+msgstr "Aanpassen van de banden"
+
+msgid "Modem information"
+msgstr "Modeminformatie"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "De nieuwe bandinstellingen zijn naar de modem verzonden. Als de wijzigingen niet zichtbaar zijn, kan het nodig zijn om de verbinding, de modem of de router opnieuw op te starten."
+
+msgid "Apply changes"
+msgstr "Wijzigingen toepassen"
+
+msgid "Restore"
+msgstr "Herstellen"
+
+msgid "Please select a band(s)"
+msgstr "Selecteer een of meerdere band(en)"
+
+msgid "Bands configuration"
+msgstr "Bandenconfiguratie"
+
+msgid "Restore default bands"
+msgstr "Standaardbanden herstellen"
+
+msgid "Waiting for device..."
+msgstr "Wachten op apparaat..."
+
+msgid "Rebooting…"
+msgstr "Systeem start opnieuw op…"
+
+msgid "Perform reboot"
+msgstr "Herstart uitvoeren"
+
+msgid "Restart"
+msgstr "Verbinding herstarten"
+
+msgid "Reboot"
+msgstr "Apparaat herstarten"
+
+msgid "Refresh"
+msgstr "Vernieuwen"
+
+msgid "Do you really want to restart the device?"
+msgstr "Weet u zeker dat u het apparaat opnieuw wilt opstarten?"
+
+msgid "Additional options"
+msgstr "Aanvullende opties"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "Selecteer de voorkeursband(en) voor de modem."
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "Weet u zeker dat u alle mogelijke banden voor de modem wilt instellen?"
+
+msgid "Preferred bands"
+msgstr "Voorkeursbanden"
+
+msgid "Configuration"
+msgstr "Configuratie"
+
+msgid "Configuration modemband"
+msgstr "Configuratie modemband"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "Instellingenpaneel voor de modemband-applicatie en de grafische gebruikersinterface."
+
+msgid "Interface"
+msgstr "Interface"
+
+msgid "Network interface for Internet access."
+msgstr "Netwerkinterface voor internettoegang."
+
+msgid "WAN restart after making changes to bands."
+msgstr "WAN herstarten na het wijzigen van de banden."
+
+msgid "Modem restart"
+msgstr "Modem herstarten"
+
+msgid "Modem restart after making changes to bands."
+msgstr "Modem herstarten na het wijzigen van de banden."
+
+msgid "Restart with AT command"
+msgstr "Herstarten met AT-commando"
+
+msgid "AT command to restart the modem."
+msgstr "AT-commando om de modem opnieuw op te starten."
+
+msgid "Port for communication with the modem"
+msgstr "Poort voor communicatie ze met de modem"
+
+msgid "Please select a port"
+msgstr "Selecteer een poort"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "Selecteer een van de beschikbare ttyUSBX-poorten."
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "Tip: Optie speciaal voor de ZTE MF286D-router."
+
+msgid "Disable"
+msgstr "Uitschakelen"
+
+msgid "Enable"
+msgstr "Inschakelen"
+
+msgid "Modem settings template"
+msgstr "Sjabloon voor modeminstellingen"
+
+msgid "Modem template configuration"
+msgstr "Configuratie modemsjabloon"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "Instellingenpaneel voor de modemband-applicatie waarmee u het pakket kunt aanpassen aan uw modem."
+
+msgid "Edit script"
+msgstr "Script bewerken"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "Ondersteunde banden zijn afhankelijk van de regio waarin de modem actief is. Door de variabele DEFAULT_LTE_BANDS aan te passen, kunt u het pakket eenvoudig afstemmen op uw modem."
+
+msgid "Waiting to read data from the modem..."
+msgstr "Wachten op het uitlezen van gegevens uit de modem..."
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Template loaded"
+msgstr "Sjabloon geladen"
+
+msgid "Refresh the view"
+msgstr "Weergave vernieuwen"
+
+msgid "Reload"
+msgstr "Opnieuw laden"
+
+msgid "Select the modem settings file"
+msgstr "Selecteer het bestand met modeminstellingen"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "Selecteer het sjabloon dat is toegewezen aan de Vendor en het ProdID van de modem."
+
+msgid "Band selection switch"
+msgstr "Schakelaar voor bandselectie"
+
+msgid "Deselect all"
+msgstr "Alles deselecteren"
+
+msgid "Select all"
+msgstr "Alles selecteren"
+
+msgid "Bands are disabled..."
+msgstr "Banden zijn uitgeschakeld..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "Controleer of u de banden correct heeft geselecteerd."
+
+msgid "No bands data available."
+msgstr "Geen gegevens over banden beschikbaar."
+
+msgid "Information about package author and available support options."
+msgstr "Informatie over de auteur van het pakket en beschikbare ondersteuningsopties."

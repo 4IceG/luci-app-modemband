@@ -1,0 +1,239 @@
+msgid ""
+msgstr ""
+"Language-Team: Rafał Wabik (IceG)\n"
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Preferred LTE bands"
+msgstr "Предпочтительные диапазоны LTE"
+
+msgid "Preferred 5G SA bands"
+msgstr "Предпочтительные диапазоны 5G SA"
+
+msgid "Preferred 5G NSA bands"
+msgstr "Предпочтительные диапазоны 5G NSA"
+
+msgid "Currently set LTE bands"
+msgstr "Текущие настройки диапазонов LTE"
+
+msgid "Currently set 5G SA bands"
+msgstr "Текущие настройки диапазонов 5G SA"
+
+msgid "Currently set 5G NSA bands"
+msgstr "Текущие настройки диапазонов 5G NSA"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "Предпочтительные диапазоны LTE/5G"
+
+msgid "Supported LTE bands"
+msgstr "Поддерживаемые диапазоны LTE"
+
+msgid "Supported 5G SA bands"
+msgstr "Поддерживаемые диапазоны 5G SA"
+
+msgid "Supported 5G NSA bands"
+msgstr "Поддерживаемые диапазоны 5G NSA"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Не удалось прочитать диапазоны 5G. Проверьте поддержку технологии модемом и его наличие в списке совместимых устройств."
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Не удалось прочитать диапазоны LTE. Проверьте поддержку технологии модемом и его наличие в списке совместимых устройств."
+
+msgid "Configuration modem frequency bands. More information about the modemband application on the %seko.one.pl forum%s."
+msgstr "Настройка частотных диапазонов модема. Подробности о приложении modemband на %sфоруме eko.one.pl%s."
+
+msgid "More information about the modemband application on the"
+msgstr "Больше информации о приложении modemband на"
+
+msgid "eko.one.pl forum"
+msgstr "форуме eko.one.pl"
+
+msgid "Unsupported Modem"
+msgstr "Неподдерживаемый модем"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Поддерживаемый модем не найден. Проверьте совместимость вашего устройства."
+
+msgid "Configuration Error"
+msgstr "Ошибка конфигурации"
+
+msgid "LTE Bands Configuration"
+msgstr "Настройка диапазонов LTE"
+
+msgid "5G SA Bands Configuration"
+msgstr "Настройка диапазонов 5G SA"
+
+msgid "5G NSA Bands Configuration"
+msgstr "Настройка диапазонов 5G NSA"
+
+msgid "Preferred bands settings"
+msgstr "Настройки предпочтительных диапазонов"
+
+msgid "Modification of the bands"
+msgstr "Изменение диапазонов"
+
+msgid "Modem information"
+msgstr "Информация о модеме"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "Новые настройки отправлены на модем. Если изменения не видны, может потребоваться перезапуск соединения, модема или роутера."
+
+msgid "Apply changes"
+msgstr "Применить изменения"
+
+msgid "Restore"
+msgstr "Восстановить"
+
+msgid "Please select a band(s)"
+msgstr "Пожалуйста, выберите диапазон(ы)"
+
+msgid "Bands configuration"
+msgstr "Конфигурация диапазонов"
+
+msgid "Restore default bands"
+msgstr "Сбросить к стандартным диапазонам"
+
+msgid "Waiting for device..."
+msgstr "Ожидание устройства..."
+
+msgid "Rebooting…"
+msgstr "Перезагрузка…"
+
+msgid "Perform reboot"
+msgstr "Выполнить перезагрузку"
+
+msgid "Restart"
+msgstr "Перезапуск соединения"
+
+msgid "Reboot"
+msgstr "Перезагрузка устройства"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Do you really want to restart the device?"
+msgstr "Вы действительно хотите перезагрузить устройство?"
+
+msgid "Additional options"
+msgstr "Дополнительные опции"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "Выберите предпочтительные диапазоны для модема."
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "Вы действительно хотите включить все возможные диапазоны?"
+
+msgid "Preferred bands"
+msgstr "Предпочтительные диапазоны"
+
+msgid "Configuration"
+msgstr "Конфигурация"
+
+msgid "Configuration modemband"
+msgstr "Настройка modemband"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "Панель управления для modemband и веб-интерфейса."
+
+msgid "Interface"
+msgstr "Интерфейс"
+
+msgid "Network interface for Internet access."
+msgstr "Сетевой интерфейс для доступа в Интернет."
+
+msgid "WAN restart after making changes to bands."
+msgstr "Перезапуск WAN после изменения диапазонов."
+
+msgid "Modem restart"
+msgstr "Перезапуск модема"
+
+msgid "Modem restart after making changes to bands."
+msgstr "Перезапуск модема после изменения диапазонов."
+
+msgid "Restart with AT command"
+msgstr "Перезапуск AT-командой"
+
+msgid "AT command to restart the modem."
+msgstr "AT-команда для перезагрузки модема."
+
+msgid "Port for communication with the modem"
+msgstr "Порт для связи с модемом"
+
+msgid "Please select a port"
+msgstr "Пожалуйста, выберите порт"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "Выберите один из доступных портов ttyUSBX."
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "Подсказка: Опция предназначена для роутера ZTE MF286D."
+
+msgid "Disable"
+msgstr "Выключить"
+
+msgid "Enable"
+msgstr "Включить"
+
+msgid "Modem settings template"
+msgstr "Шаблон настроек модема"
+
+msgid "Modem template configuration"
+msgstr "Настройка шаблона модема"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "Панель настроек приложения modemband для адаптации пакета под ваш модем."
+
+msgid "Edit script"
+msgstr "Редактировать скрипт"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "Поддерживаемые частоты зависят от региона. Изменяя переменную DEFAULT_LTE_BANDS, вы адаптируете пакет под свой модем."
+
+msgid "Waiting to read data from the modem..."
+msgstr "Ожидание данных от модема..."
+
+msgid "Edit"
+msgstr "Редактировать"
+
+msgid "Template loaded"
+msgstr "Шаблон загружен"
+
+msgid "Refresh the view"
+msgstr "Обновить вид"
+
+msgid "Reload"
+msgstr "Перезагрузить"
+
+msgid "Select the modem settings file"
+msgstr "Выберите файл настроек модема"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "Выберите шаблон, соответствующий Vendor и ProdID модема."
+
+msgid "Band selection switch"
+msgstr "Переключатель выбора диапазонов"
+
+msgid "Deselect all"
+msgstr "Снять выделение"
+
+msgid "Select all"
+msgstr "Выбрать все"
+
+msgid "Bands are disabled..."
+msgstr "Диапазоны отключены..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "Проверьте правильность выбора диапазонов."
+
+msgid "No bands data available."
+msgstr "Данные о диапазонах отсутствуют."
+
+msgid "Information about package author and available support options."
+msgstr "Информация об авторе пакета и вариантах поддержки."
+
+msgid "Restart WAN"
+msgstr "Перезапустить WAN"

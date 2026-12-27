@@ -1,0 +1,245 @@
+msgid ""
+msgstr ""
+"Language-Team: Rafał Wabik (IceG)\n"
+"Language: da\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Preferred LTE bands"
+msgstr "Foretrukne LTE-bånd"
+
+msgid "Preferred 5G SA bands"
+msgstr "Foretrukne 5G SA-bånd"
+
+msgid "Preferred 5G NSA bands"
+msgstr "Foretrukne 5G NSA-bånd"
+
+msgid "Currently set LTE bands"
+msgstr "Aktuelt indstillede LTE-bånd"
+
+msgid "Currently set 5G SA bands"
+msgstr "Aktuelt indstillede 5G SA-bånd"
+
+msgid "Currently set 5G NSA bands"
+msgstr "Aktuelt indstillede 5G NSA-bånd"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "Foretrukne LTE/5G-b\eånd"
+
+msgid "Supported LTE bands"
+msgstr "Understøttede LTE-bånd"
+
+msgid "Supported 5G SA bands"
+msgstr "Understøttede 5G SA-bånd"
+
+msgid "Supported 5G NSA bands"
+msgstr "Understøttede 5G NSA-bånd"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "5G-bånd kan ikke læses. Kontroller, om dit modem understøtter denne teknologi, og om det er på listen over understøttede modemer."
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "LTE-bånd kan ikke læses. Kontroller, om dit modem understøtter denne teknologi, og om det er på listen over understøttede modemer."
+
+msgid ""
+"Configuration modem frequency bands. More "
+"information about the modemband application on the %seko.one.pl forum%s."
+msgstr ""
+"Konfiguration af modemmets frekvensbånd. Mere "
+"information om modemband-applikationen på %seko.one.pl-forummet%s."
+
+msgid "More information about the modemband application on the"
+msgstr "Mere information om modemband-applikationen på"
+
+msgid "eko.one.pl forum"
+msgstr "eko.one.pl-forum"
+
+msgid "Unsupported Modem"
+msgstr "Ikke-understøttet modem"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Der blev ikke fundet noget understøttet modem. Kontroller, om dit modem understøtter denne teknologi, og om det er på listen over understøttede modemer."
+
+msgid "Configuration Error"
+msgstr "Konfigurationsfejl"
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "LTE-bånd kan ikke læses. Kontroller, om dit modem understøtter denne teknologi, og om det er på listen over understøttede modemer."
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "5G-bånd kan ikke læses. Kontroller, om dit modem understøtter denne teknologi, og om det er på listen over understøttede modemer."
+
+msgid "LTE Bands Configuration"
+msgstr "Konfiguration af LTE-bånd"
+
+msgid "5G SA Bands Configuration"
+msgstr "Konfiguration af 5G SA-bånd"
+
+msgid "5G NSA Bands Configuration"
+msgstr "Konfiguration af 5G NSA-bånd"
+
+msgid "Preferred bands settings"
+msgstr "Indstillinger for foretrukne bånd"
+
+msgid "Modification of the bands"
+msgstr "Ændring af bånd"
+
+msgid "Modem information"
+msgstr "Modeminformation"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "De nye båndindstillinger er blevet sendt til modemmet. Hvis ændringerne ikke er synlige, kan det være nødvendigt at genstarte forbindelsen, modemmet eller routeren."
+
+msgid "Apply changes"
+msgstr "Anvend ændringer"
+
+msgid "Restore"
+msgstr "Gendan"
+
+msgid "Please select a band(s)"
+msgstr "Vælg venligst et eller flere bånd"
+
+msgid "Bands configuration"
+msgstr "Konfiguration af bånd"
+
+msgid "Restore default bands"
+msgstr "Gendan standardbånd"
+
+msgid "Waiting for device..."
+msgstr "Ventmer på enhed..."
+
+msgid "Rebooting…"
+msgstr "Genstarter…"
+
+msgid "Perform reboot"
+msgstr "Udfør genstart"
+
+msgid "Restart"
+msgstr "Genstart forbindelse"
+
+msgid "Reboot"
+msgstr "Genstart enhed"
+
+msgid "Refresh"
+msgstr "Opdater"
+
+msgid "Do you really want to restart the device?"
+msgstr "Vil du virkelig genstarte enheden?"
+
+msgid "Additional options"
+msgstr "Yderligere indstillinger"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "Vælg de(t) foretrukne bånd til modemmet."
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "Vil du virkelig konfigurere alle mulige bånd til modemmet?"
+
+msgid "Preferred bands"
+msgstr "Foretrukne bånd"
+
+msgid "Configuration"
+msgstr "Konfiguration"
+
+msgid "Configuration modemband"
+msgstr "Konfiguration af modemband"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "Konfigurationspanel til modemband og GUI-applikation."
+
+msgid "Interface"
+msgstr "Grænseflade"
+
+msgid "Network interface for Internet access."
+msgstr "Netværksgrænseflade til internetadgang."
+
+msgid "WAN restart after making changes to bands."
+msgstr "WAN-genstart efter ændringer af bånd."
+
+msgid "Modem restart"
+msgstr "Genstart af modem"
+
+msgid "Modem restart after making changes to bands."
+msgstr "Genstart af modem efter ændringer af bånd."
+
+msgid "Restart with AT command"
+msgstr "Genstart med AT-kommando"
+
+msgid "AT command to restart the modem."
+msgstr "AT-kommando til at genstarte modemmet."
+
+msgid "Port for communication with the modem"
+msgstr "Port til kommunikation med modemmet"
+
+msgid "Please select a port"
+msgstr "Vælg venligst en port"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "Vælg en af de tilgængelige ttyUSBX-porte."
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "Tip: Denne indstilling er dedikeret til ZTE MF286D-routeren."
+
+msgid "Disable"
+msgstr "Deaktiver"
+
+msgid "Enable"
+msgstr "Aktiver"
+
+msgid "Modem settings template"
+msgstr "Skabelon til modemindstillinger"
+
+msgid "Modem template configuration"
+msgstr "Konfiguration af modemskabelon"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "Indstillingspanel til modemband-applikationen, der giver dig mulighed for at tilpasse pakken til dit modem."
+
+msgid "Edit script"
+msgstr "Rediger script"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "Understøttede bånd afhænger af den region, som modemmet fungerer i. Ved at ændre variablen DEFAULT_LTE_BANDS kan du nemt tilpasse pakken til dit modem."
+
+msgid "Waiting to read data from the modem..."
+msgstr "Venter på at læse data fra modemmet..."
+
+msgid "Edit"
+msgstr "Rediger"
+
+msgid "Template loaded"
+msgstr "Skabelon indlæst"
+
+msgid "Refresh the view"
+msgstr "Opdater visningen"
+
+msgid "Reload"
+msgstr "Genindlæs"
+
+msgid "Select the modem settings file"
+msgstr "Vælg modemmets indstillingsfil"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "Vælg den skabelon, der er tildelt modemmets Vendor- og ProdID."
+
+msgid "Band selection switch"
+msgstr "Omskifter til båndvalg"
+
+msgid "Deselect all"
+msgstr "Fravælg alle"
+
+msgid "Select all"
+msgstr "Vælg alle"
+
+msgid "Bands are disabled..."
+msgstr "Bånd er deaktiveret..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "Kontroller, om du har valgt båndene korrekt."
+
+msgid "No bands data available."
+msgstr "Ingen tilgængelige data om bånd."
+
+msgid "Information about package author and available support options."
+msgstr "Information om pakkens forfatter og tilgængelige supportmuligheder."

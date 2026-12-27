@@ -12,8 +12,8 @@ PKG_MAINTAINER:=Rafał Wabik <4Rafal@gmail.com>
 LUCI_DESCRIPTION:=LuCI JS interface for the modemband. The package allows set LTE/5G bands for selected 4G/5G modems.
 LUCI_PKGARCH:=all
 LUCI_DEPENDS:=+sms-tool +modemband
-PKG_VERSION:=1.0.31
-PKG_RELEASE:=20260215
+PKG_VERSION:=1.0.32
+PKG_RELEASE:=20261227
 
 include $(TOPDIR)/feeds/luci/luci.mk
 

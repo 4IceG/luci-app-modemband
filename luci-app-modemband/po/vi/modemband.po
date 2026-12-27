@@ -1,0 +1,238 @@
+msgid ""
+msgstr ""
+"Language-Team: Rafał Wabik (IceG)\n"
+"Language: vi\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Preferred LTE bands"
+msgstr "Băng tần LTE ưu tiên"
+
+msgid "Preferred 5G SA bands"
+msgstr "Băng tần 5G SA ưu tiên"
+
+msgid "Preferred 5G NSA bands"
+msgstr "Băng tần 5G NSA ưu tiên"
+
+msgid "Currently set LTE bands"
+msgstr "Băng tần LTE hiện tại"
+
+msgid "Currently set 5G SA bands"
+msgstr "Băng tần 5G SA hiện tại"
+
+msgid "Currently set 5G NSA bands"
+msgstr "Băng tần 5G NSA hiện tại"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "Băng tần LTE/5G ưu tiên"
+
+msgid "Supported LTE bands"
+msgstr "Băng tần LTE được hỗ trợ"
+
+msgid "Supported 5G SA bands"
+msgstr "Băng tần 5G SA được hỗ trợ"
+
+msgid "Supported 5G NSA bands"
+msgstr "Băng tần 5G NSA được hỗ trợ"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Không thể đọc băng tần 5G. Kiểm tra xem modem có hỗ trợ công nghệ này không."
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Không thể đọc băng tần LTE. Kiểm tra xem modem có hỗ trợ công nghệ này không."
+
+msgid "Configuration modem frequency bands. More information about the modemband application on the %seko.one.pl forum%s."
+msgstr "Cấu hình băng tần modem. Thông tin thêm tại %sdiễn đàn eko.one.pl%s."
+
+msgid "More information about the modemband application on the"
+msgstr "Thông tin thêm về ứng dụng modemband tại"
+
+msgid "eko.one.pl forum"
+msgstr "diễn đàn eko.one.pl"
+
+msgid "Unsupported Modem"
+msgstr "Modem không được hỗ trợ"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "Không tìm thấy modem phù hợp. Vui lòng kiểm tra danh sách hỗ trợ."
+
+msgid "Configuration Error"
+msgstr "Lỗi cấu hình"
+
+msgid "LTE Bands Configuration"
+msgstr "Cấu hình băng tần LTE"
+
+msgid "5G SA Bands Configuration"
+msgstr "Cấu hình băng tần 5G SA"
+
+msgid "5G NSA Bands Configuration"
+msgstr "Cấu hình băng tần 5G NSA"
+
+msgid "Preferred bands settings"
+msgstr "Cài đặt băng tần ưu tiên"
+
+msgid "Modification of the bands"
+msgstr "Sửa đổi băng tần"
+
+msgid "Modem information"
+msgstr "Thông tin modem"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "Đã gửi cài đặt mới. Nếu không thấy thay đổi, hãy khởi động lại kết nối hoặc thiết bị."
+
+msgid "Apply changes"
+msgstr "Áp dụng thay đổi"
+
+msgid "Restore"
+msgstr "Khôi phục"
+
+msgid "Please select a band(s)"
+msgstr "Vui lòng chọn băng tần"
+
+msgid "Bands configuration"
+msgstr "Cấu hình băng tần"
+
+msgid "Restore default bands"
+msgstr "Khôi phục băng tần mặc định"
+
+msgid "Waiting for device..."
+msgstr "Đang chờ thiết bị..."
+
+msgid "Rebooting…"
+msgstr "Đang khởi động lại…"
+
+msgid "Perform reboot"
+msgstr "Thực hiện khởi động lại"
+
+msgid "Restart"
+msgstr "Khởi động lại kết nối"
+
+msgid "Reboot"
+msgstr "Khởi động lại thiết bị"
+
+msgid "Refresh"
+msgstr "Làm mới"
+
+msgid "Do you really want to restart the device?"
+msgstr "Bạn có thực sự muốn khởi động lại thiết bị?"
+
+msgid "Additional options"
+msgstr "Tùy chọn bổ sung"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "Chọn các băng tần ưu tiên cho modem."
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "Bạn có muốn thiết lập tất cả băng tần khả dụng không?"
+
+msgid "Preferred bands"
+msgstr "Băng tần ưu tiên"
+
+msgid "Configuration"
+msgstr "Cấu hình"
+
+msgid "Configuration modemband"
+msgstr "Cấu hình modemband"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "Bảng cấu hình cho modemband và ứng dụng GUI."
+
+msgid "Interface"
+msgstr "Giao diện"
+
+msgid "Network interface for Internet access."
+msgstr "Giao diện mạng để truy cập Internet."
+
+msgid "WAN restart after making changes to bands."
+msgstr "Khởi động lại WAN sau khi thay đổi băng tần."
+
+msgid "Modem restart"
+msgstr "Khởi động lại modem"
+
+msgid "Modem restart after making changes to bands."
+msgstr "Khởi động lại modem sau khi thay đổi băng tần."
+
+msgid "Restart with AT command"
+msgstr "Khởi động lại bằng lệnh AT"
+
+msgid "AT command to restart the modem."
+msgstr "Lệnh AT để khởi động lại modem."
+
+msgid "Port for communication with the modem"
+msgstr "Cổng giao tiếp với modem"
+
+msgid "Please select a port"
+msgstr "Vui lòng chọn một cổng"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "Chọn một trong các cổng ttyUSBX khả dụng."
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "Gợi ý: Tùy chọn dành riêng cho router ZTE MF286D."
+
+msgid "Disable"
+msgstr "Vô hiệu hóa"
+
+msgid "Enable"
+msgstr "Kích hoạt"
+
+msgid "Modem settings template"
+msgstr "Mẫu cài đặt modem"
+
+msgid "Modem template configuration"
+msgstr "Cấu hình mẫu modem"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "Bảng cài đặt cho phép tùy chỉnh gói cho modem của bạn."
+
+msgid "Edit script"
+msgstr "Sửa tập lệnh"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "Băng tần phụ thuộc vào khu vực. Chỉnh sửa biến DEFAULT_LTE_BANDS để thích ứng với modem."
+
+msgid "Waiting to read data from the modem..."
+msgstr "Đang chờ đọc dữ liệu từ modem..."
+
+msgid "Edit"
+msgstr "Chỉnh sửa"
+
+msgid "Template loaded"
+msgstr "Đã tải mẫu"
+
+msgid "Refresh the view"
+msgstr "Làm mới chế độ xem"
+
+msgid "Reload"
+msgstr "Tải lại"
+
+msgid "Select the modem settings file"
+msgstr "Chọn tệp cài đặt modem"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "Chọn mẫu được chỉ định cho Vendor và ProdID của modem."
+
+msgid "Band selection switch"
+msgstr "Công tắc chọn băng tần"
+
+msgid "Deselect all"
+msgstr "Bỏ chọn tất cả"
+
+msgid "Select all"
+msgstr "Chọn tất cả"
+
+msgid "Bands are disabled..."
+msgstr "Các băng tần đã bị tắt..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "Kiểm tra xem bạn đã chọn đúng băng tần chưa."
+
+msgid "No bands data available."
+msgstr "Không có dữ liệu băng tần."
+
+msgid "Information about package author and available support options."
+msgstr "Thông tin về tác giả và hỗ trợ."
+
+msgid "Restart WAN"
+msgstr "Khởi động lại WAN"

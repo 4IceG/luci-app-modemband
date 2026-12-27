@@ -1,0 +1,234 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Preferred LTE bands"
+msgstr "推奨LTEバンド"
+
+msgid "Preferred 5G SA bands"
+msgstr "推奨5G SAバンド"
+
+msgid "Preferred 5G NSA bands"
+msgstr "推奨5G NSAバンド"
+
+msgid "Currently set LTE bands"
+msgstr "現在設定されているLTEバンド"
+
+msgid "Currently set 5G SA bands"
+msgstr "現在設定されている5G SAバンド"
+
+msgid "Currently set 5G NSA bands"
+msgstr "現在設定されている5G NSAバンド"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "推奨LTE/5Gバンド"
+
+msgid "Supported LTE bands"
+msgstr "サポートされているLTEバンド"
+
+msgid "Supported 5G SA bands"
+msgstr "サポートされている5G SAバンド"
+
+msgid "Supported 5G NSA bands"
+msgstr "サポートされている5G NSAバンド"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "5Gバンドを読み込めません。モデムがこのテクノロジーをサポートしているか、サポートされているモデムのリストに含まれているか確認してください。"
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "LTEバンドを読み込めません。モデムがこのテクノロジーをサポートしているか、サポートされているモデムのリストに含まれているか確認してください。"
+
+msgid "Configuration modem frequency bands. More information about the modemband application on the %seko.one.pl forum%s."
+msgstr "モデム周波数バンド設定。modemband アプリケーションについての詳細は %seko.one.plフォーラム%s を参照。"
+
+msgid "More information about the modemband application on the"
+msgstr "modemband アプリケーションについての詳細は"
+
+msgid "eko.one.pl forum"
+msgstr "eko.one.plフォーラム"
+
+msgid "Unsupported Modem"
+msgstr "サポートされていないモデム"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "サポートされているモデムが見つかりません。モデムがこのテクノロジーをサポートしているか、サポートされているモデムのリストに含まれているか確認してください。"
+
+msgid "Configuration Error"
+msgstr "設定エラー"
+
+msgid "LTE Bands Configuration"
+msgstr "LTEバンド設定"
+
+msgid "5G SA Bands Configuration"
+msgstr "5G SAバンド設定"
+
+msgid "5G NSA Bands Configuration"
+msgstr "5G NSAバンド設定"
+
+msgid "Preferred bands settings"
+msgstr "推奨バンド設定"
+
+msgid "Modification of the bands"
+msgstr "バンド修正"
+
+msgid "Modem information"
+msgstr "モデム情報"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "新しいバンド設定がモデムに送信されました。変更が反映されない場合は、接続、モデム、またはルーターの再起動が必要になる場合があります。"
+
+msgid "Apply changes"
+msgstr "変更を適用"
+
+msgid "Restore"
+msgstr "復元"
+
+msgid "Please select a band(s)"
+msgstr "バンドを選択してください"
+
+msgid "Bands configuration"
+msgstr "バンド設定"
+
+msgid "Restore default bands"
+msgstr "デフォルトバンドを復元"
+
+msgid "Waiting for device..."
+msgstr "デバイスを待機中..."
+
+msgid "Rebooting…"
+msgstr "再起動中..."
+
+msgid "Perform reboot"
+msgstr "再起動を実行"
+
+msgid "Restart"
+msgstr "再起動"
+
+msgid "Reboot"
+msgstr "リセット"
+
+msgid "Refresh"
+msgstr "更新"
+
+msgid "Do you really want to restart the device?"
+msgstr "デバイスを再起動しますか？"
+
+msgid "Additional options"
+msgstr "追加オプション"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "モデムの推奨バンドを選択します。"
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "モデムのすべての利用可能なバンドを設定しますか？"
+
+msgid "Preferred bands"
+msgstr "推奨バンド"
+
+msgid "Configuration"
+msgstr "設定"
+
+msgid "Configuration modemband"
+msgstr "modemband設定"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "modemband および GUI アプリケーション用の設定パネル。"
+
+msgid "Interface"
+msgstr "インターフェース"
+
+msgid "Network interface for Internet access."
+msgstr "インターネットアクセス用ネットワークインターフェース。"
+
+msgid "WAN restart after making changes to bands."
+msgstr "バンド変更後の WAN 再起動。"
+
+msgid "Modem restart"
+msgstr "モデム再起動"
+
+msgid "Modem restart after making changes to bands."
+msgstr "バンド変更後のモデム再起動。"
+
+msgid "Restart with AT command"
+msgstr "AT コマンドで再起動"
+
+msgid "AT command to restart the modem."
+msgstr "モデムを再起動するATコマンド。"
+
+msgid "Port for communication with the modem"
+msgstr "モデムとの通信用ポート"
+
+msgid "Please select a port"
+msgstr "ポートを選択してください"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "利用可能なttyUSBXポートから1つを選択します。"
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "ヒント: ZTE MF286D ルーター専用オプション。"
+
+msgid "Disable"
+msgstr "無効にする"
+
+msgid "Enable"
+msgstr "有効にする"
+
+msgid "Modem settings template"
+msgstr "モデム設定テンプレート"
+
+msgid "Modem template configuration"
+msgstr "モデムテンプレート設定"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "modemband アプリケーション用の設定パネル。モデムに合わせてパッケージをカスタマイズできます。"
+
+msgid "Edit script"
+msgstr "スクリプトを編集"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "サポートされているバンドはモデムが動作する地域によって異なります。DEFAULT_LTE_BANDS変数を変更することで、パッケージをモデムに合わせて簡単に調整できます。"
+
+msgid "Waiting to read data from the modem..."
+msgstr "モデムからデータを読み込み中..."
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Template loaded"
+msgstr "テンプレートが読み込まれました"
+
+msgid "Refresh the view"
+msgstr "ビューを更新"
+
+msgid "Reload"
+msgstr "再読み込み"
+
+msgid "Select the modem settings file"
+msgstr "モデム設定ファイルを選択"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "モデムのベンダーとProdIDに割り当てられたテンプレートを選択します。"
+
+msgid "Band selection switch"
+msgstr "バンド選択スイッチ"
+
+msgid "Deselect all"
+msgstr "すべてを選択解除"
+
+msgid "Select all"
+msgstr "すべて選択"
+
+msgid "Bands are disabled..."
+msgstr "バンドは無効です..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "バンドが正しく選択されているか確認してください。"
+
+msgid "No bands data available."
+msgstr "利用可能なバンドデータがありません。"
+
+msgid "Information about package author and available support options."
+msgstr "パッケージ作成者と利用可能なサポートオプションに関する情報。"

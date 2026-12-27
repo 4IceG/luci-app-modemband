@@ -1,0 +1,234 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Preferred LTE bands"
+msgstr "선호하는 LTE 대역"
+
+msgid "Preferred 5G SA bands"
+msgstr "선호하는 5G SA 대역"
+
+msgid "Preferred 5G NSA bands"
+msgstr "선호하는 5G NSA 대역"
+
+msgid "Currently set LTE bands"
+msgstr "현재 설정된 LTE 대역"
+
+msgid "Currently set 5G SA bands"
+msgstr "현재 설정된 5G SA 대역"
+
+msgid "Currently set 5G NSA bands"
+msgstr "현재 설정된 5G NSA 대역"
+
+msgid "Preferred LTE/5G Bands"
+msgstr "선호하는 LTE/5G 대역"
+
+msgid "Supported LTE bands"
+msgstr "지원되는 LTE 대역"
+
+msgid "Supported 5G SA bands"
+msgstr "지원되는 5G SA 대역"
+
+msgid "Supported 5G NSA bands"
+msgstr "지원되는 5G NSA 대역"
+
+msgid "5G bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "5G 대역을 읽을 수 없습니다. 모뎀이 이 기술을 지원하는지 확인하고 지원하는 모뎀 목록에 포함되어 있는지 확인하세요."
+
+msgid "LTE bands cannot be read. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "LTE 대역을 읽을 수 없습니다. 모뎀이 이 기술을 지원하는지 확인하고 지원하는 모뎀 목록에 포함되어 있는지 확인하세요."
+
+msgid "Configuration modem frequency bands. More information about the modemband application on the %seko.one.pl forum%s."
+msgstr "모뎀 주파수 대역 구성. modemband 응용 프로그램에 대한 자세한 내용은 %seko.one.pl 포럼%s을 참조하세요."
+
+msgid "More information about the modemband application on the"
+msgstr "modemband 응용 프로그램에 대한 자세한 내용은"
+
+msgid "eko.one.pl forum"
+msgstr "eko.one.pl 포럼"
+
+msgid "Unsupported Modem"
+msgstr "지원하지 않는 모뎀"
+
+msgid "No supported modem was found. Check if your modem supports this technology and if it is in the list of supported modems."
+msgstr "지원되는 모뎀을 찾을 수 없습니다. 모뎀이 이 기술을 지원하는지 확인하고 지원하는 모뎀 목록에 포함되어 있는지 확인하세요."
+
+msgid "Configuration Error"
+msgstr "구성 오류"
+
+msgid "LTE Bands Configuration"
+msgstr "LTE 대역 구성"
+
+msgid "5G SA Bands Configuration"
+msgstr "5G SA 대역 구성"
+
+msgid "5G NSA Bands Configuration"
+msgstr "5G NSA 대역 구성"
+
+msgid "Preferred bands settings"
+msgstr "선호하는 대역 설정"
+
+msgid "Modification of the bands"
+msgstr "대역 수정"
+
+msgid "Modem information"
+msgstr "모뎀 정보"
+
+msgid "The new bands settings have been sent to the modem. If the changes are not visible, a restart of the connection, modem or router may be required."
+msgstr "새 대역 설정이 모뎀으로 전송되었습니다. 변경 사항이 보이지 않으면 연결, 모뎀 또는 라우터를 다시 시작해야 할 수 있습니다."
+
+msgid "Apply changes"
+msgstr "변경 적용"
+
+msgid "Restore"
+msgstr "복원"
+
+msgid "Please select a band(s)"
+msgstr "대역을 선택하세요"
+
+msgid "Bands configuration"
+msgstr "대역 구성"
+
+msgid "Restore default bands"
+msgstr "기본 대역 복원"
+
+msgid "Waiting for device..."
+msgstr "장치 대기 중..."
+
+msgid "Rebooting…"
+msgstr "다시 시작 중…"
+
+msgid "Perform reboot"
+msgstr "다시 시작 실행"
+
+msgid "Restart"
+msgstr "다시 시작"
+
+msgid "Reboot"
+msgstr "재부팅"
+
+msgid "Refresh"
+msgstr "새로고침"
+
+msgid "Do you really want to restart the device?"
+msgstr "장치를 다시 시작하시겠습니까?"
+
+msgid "Additional options"
+msgstr "추가 옵션"
+
+msgid "Select the preferred band(s) for the modem."
+msgstr "모뎀의 선호하는 대역을 선택합니다."
+
+msgid "Do you really want to set up all possible bands for the modem?"
+msgstr "모뎀의 모든 가능한 대역을 설정하시겠습니까?"
+
+msgid "Preferred bands"
+msgstr "선호하는 대역"
+
+msgid "Configuration"
+msgstr "구성"
+
+msgid "Configuration modemband"
+msgstr "modemband 구성"
+
+msgid "Configuration panel for modemband and gui application."
+msgstr "modemband 및 GUI 응용 프로그램의 구성 패널."
+
+msgid "Interface"
+msgstr "인터페이스"
+
+msgid "Network interface for Internet access."
+msgstr "인터넷 액세스용 네트워크 인터페이스."
+
+msgid "WAN restart after making changes to bands."
+msgstr "대역 변경 후 WAN 다시 시작."
+
+msgid "Modem restart"
+msgstr "모뎀 다시 시작"
+
+msgid "Modem restart after making changes to bands."
+msgstr "대역 변경 후 모뎀 다시 시작."
+
+msgid "Restart with AT command"
+msgstr "AT 명령으로 다시 시작"
+
+msgid "AT command to restart the modem."
+msgstr "모뎀을 다시 시작하는 AT 명령."
+
+msgid "Port for communication with the modem"
+msgstr "모뎀과의 통신용 포트"
+
+msgid "Please select a port"
+msgstr "포트를 선택하세요"
+
+msgid "Select one of the available ttyUSBX ports."
+msgstr "사용 가능한 ttyUSBX 포트 중 하나를 선택합니다."
+
+msgid "Hint: Option dedicated to the ZTE MF286D router."
+msgstr "힌트: ZTE MF286D 라우터 전용 옵션."
+
+msgid "Disable"
+msgstr "비활성화"
+
+msgid "Enable"
+msgstr "활성화"
+
+msgid "Modem settings template"
+msgstr "모뎀 설정 템플릿"
+
+msgid "Modem template configuration"
+msgstr "모뎀 템플릿 구성"
+
+msgid "Settings panel for the modemband application that allows you to customize the package for your modem."
+msgstr "모뎀에 맞게 패키지를 사용자 정의할 수 있는 modemband 응용 프로그램의 설정 패널."
+
+msgid "Edit script"
+msgstr "스크립트 편집"
+
+msgid "Supported bands depend on the region in which the modem operates. By modifying the DEFAULT_LTE_BANDS variable, you can easily adapt the package to your modem."
+msgstr "지원되는 대역은 모뎀이 작동하는 지역에 따라 다릅니다. DEFAULT_LTE_BANDS 변수를 수정하여 패키지를 모뎀에 맞게 쉽게 조정할 수 있습니다."
+
+msgid "Waiting to read data from the modem..."
+msgstr "모뎀에서 데이터를 읽기 대기 중..."
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Template loaded"
+msgstr "템플릿이 로드되었습니다"
+
+msgid "Refresh the view"
+msgstr "보기 새로고침"
+
+msgid "Reload"
+msgstr "다시 로드"
+
+msgid "Select the modem settings file"
+msgstr "모뎀 설정 파일 선택"
+
+msgid "Select the template assigned to the Vendor and ProdID of the modem."
+msgstr "모뎀의 Vendor 및 ProdID에 할당된 템플릿을 선택합니다."
+
+msgid "Band selection switch"
+msgstr "대역 선택 스위치"
+
+msgid "Deselect all"
+msgstr "모두 선택 해제"
+
+msgid "Select all"
+msgstr "모두 선택"
+
+msgid "Bands are disabled..."
+msgstr "대역이 비활성화되었습니다..."
+
+msgid "Check if you have selected the bands correctly."
+msgstr "대역이 올바르게 선택되었는지 확인합니다."
+
+msgid "No bands data available."
+msgstr "사용 가능한 대역 데이터가 없습니다."
+
+msgid "Information about package author and available support options."
+msgstr "패키지 작성자 및 사용 가능한 지원 옵션에 대한 정보."

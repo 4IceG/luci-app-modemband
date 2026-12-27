@@ -236,3 +236,6 @@ msgstr "Sprawdź, czy prawidłowo wybrałeś pasma."
 msgid "No bands data available."
 msgstr "Brak dostępnych danych o pasmach."
 
+msgid "Information about package author and available support options."
+msgstr "Informacje o autorze pakietu i dostępnych opcjach wsparcia."
+
